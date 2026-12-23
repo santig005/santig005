@@ -1,52 +1,38 @@
-<img alt="Night Coding" src="./assets/Hand%20Wave.gif" width='40' align="left"/><h2>Hey there! I'm Santiago</h2>
+# Santiago Gómez
 
-<!-- ## 👋 &nbsp;Hey there! I'm Santiago -->
+**English** · [Español](README.es.md)
 
-### 👨🏻‍💻 &nbsp;About Me
+Computer Science graduate from EAFIT University (Medellín, Colombia). I build things I end up using myself: phone apps, automation, and tools for working with AI agents. I am currently learning more about AI, data engineering and cloud architecture.
 
-💡 &nbsp;I like to explore new technologies and develop software solutions and quick hacks.\
-🎓 &nbsp;I'm a recently Computer Science graduated from the Eafit University.\
-🌱 &nbsp;I'm on track for learning more about Artificial Intelligence, Data Engineering Systems Design, and Cloud Architecture.\
-✉️ &nbsp;You can shoot me an email at sjgomeza@eafit.edu.co! I'll try to respond as soon as I can.
+[LinkedIn](https://linkedin.com/in/santiago-gomez-alzate) · [Email](mailto:sjgomeza@eafit.edu.co) · [Instagram](https://instagram.com/santia_gom)
 
-<img alt="Night Coding" src="https://raw.githubusercontent.com/AVS1508/AVS1508/master/assets/Night-Coding.gif" align="right"/>
+## Selected projects
 
-### 🛠 &nbsp;Tech Stack
+**[NFC Tags](https://github.com/santig005/NFC-Tags)** · TypeScript, Kotlin, React Native, SQLite<br>
+An Android habit tracker you log by tapping an NFC sticker. A pure TypeScript engine splits each goal into time windows and plans reminders on the phone.
 
-![Python](https://img.shields.io/badge/-Python-05122A?style=flat&logo=python)&nbsp;
-![JavaScript](https://img.shields.io/badge/-JavaScript-05122A?style=flat&logo=javascript)&nbsp;
-![Java](https://img.shields.io/badge/-Java-05122A?style=flat&logo=Java&logoColor=FFA518)&nbsp;
-![C](https://img.shields.io/badge/-C-05122A?style=flat&logo=C&logoColor=A8B9CC)&nbsp;
-![C++](https://img.shields.io/badge/-C++-05122A?style=flat&logo=C%2B%2B&logoColor=00599C)&nbsp;
-![React](https://img.shields.io/badge/-React-05122A?style=flat&logo=react)&nbsp;
-![Node.js](https://img.shields.io/badge/-Node.js-05122A?style=flat&logo=node.js)&nbsp;
-![Django](https://img.shields.io/badge/-Django-05122A?style=flat&logo=django&logoColor=092E20)&nbsp;
-![Bootstrap](https://img.shields.io/badge/-Bootstrap-05122A?style=flat&logo=bootstrap&logoColor=563D7C)\
-![HTML](https://img.shields.io/badge/-HTML-05122A?style=flat&logo=HTML5)&nbsp;
-![CSS](https://img.shields.io/badge/-CSS-05122A?style=flat&logo=CSS3&logoColor=1572B6)&nbsp;
-![Git](https://img.shields.io/badge/-Git-05122A?style=flat&logo=git)&nbsp;
-![GitHub](https://img.shields.io/badge/-GitHub-05122A?style=flat&logo=github)&nbsp;
-![Markdown](https://img.shields.io/badge/-Markdown-05122A?style=flat&logo=markdown)\
-![Visual Studio Code](https://img.shields.io/badge/-Visual%20Studio%20Code-05122A?style=flat&logo=visual-studio-code&logoColor=007ACC)&nbsp;
+**[Motion NVR](https://github.com/santig005/motion-nvr)** · Bash, ffmpeg, Kotlin, Jetpack Compose<br>
+An old Android phone turned into a 24/7 motion-triggered recorder for a Wi-Fi camera, with an app to watch the clips. Its [incident log](https://github.com/santig005/motion-nvr/blob/main/docs/INCIDENTS.md) covers eleven real failures and what each one changed.
 
-### ⚙️ &nbsp;GitHub Analytics
+**[Sellio](https://github.com/santig005/Cards)** · Next.js, TypeScript, PostgreSQL (Supabase)<br>
+Digital stamp cards for small shops. Customers scan a QR code to open their card, with no app to install, and PostgreSQL row-level security isolates each shop's data.
 
-<p align="center">
-<a href="https://github.com/santig005">
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=santig005&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=santig005&layout=compact&langs_count=8&theme=algolia"/>
-</a>
-</p>
+**[harness-forge](https://github.com/santig005/harness-forge)** · Claude Code plugins, Python<br>
+Shared working principles plus hackathon and video packs that set up a new project's plan, rules and checks for AI agents.
 
-### 🤝🏻 &nbsp;Connect with Me
+### Built with a team
 
-<p align="center">
-<a href="https://linkedin.com/in/santiago-gomez-alzate"><img src="https://img.shields.io/badge/-Santiago%20Gomez%20-0077B5?style=flat&logo=Linkedin&logoColor=white"/></a>
-<a href="mailto:sjgomeza@efit.edu.co"><img src="https://img.shields.io/badge/-sjgomeza@eafit.edu.co-D14836?style=flat&logo=Gmail&logoColor=white"/></a>
-<a href="https://instagram.com/santia_gom"><img src="https://img.shields.io/badge/-@santia_gom-E4405F?style=flat&logo=Instagram&logoColor=white"/></a>
-</p>
+**[Mercampus](https://github.com/santig005/Mercampus)** · Next.js, MongoDB · [live](https://mercampus.vercel.app)<br>
+A marketplace where university students in Colombia buy and sell food from each other.
 
------
-Credits: [Santiago Gomez Alzate](https://github.com/santig005)
+**[Metro de Medellín ridership](https://github.com/santig005/metro-medellin-ml)** · Python, LightGBM, Streamlit<br>
+Hourly passenger forecasts for the city's 12 metro, cable car, tram and bus lines, compared against a simple historical baseline.
 
-Last Edited on: 28/02/2025
+**[Distributed systems with gRPC](https://github.com/santig005/Distributed-Systems-gRPC)** · gRPC, RabbitMQ<br>
+Microservices behind an API gateway, with a message queue that holds requests while a service is down.
+
+### Smaller ones
+
+- [Parsers](https://github.com/santig005/Parsers): LL(1) and SLR(1) parser construction in C++, from FIRST/FOLLOW sets to parsing tables.
+- [FEN Validator](https://github.com/santig005/FEN-Validator): a PyQt5 app that checks chess FEN notation as you type and draws the board.
+- [Pokédex dashboard](https://github.com/santig005/pokedex-django): a small Django exercise in consuming a REST API.
